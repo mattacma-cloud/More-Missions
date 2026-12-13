@@ -7,9 +7,9 @@ KOS, BD, taintedloki, Wulf, Bluewinds, and to Kierk who got those missions ready
 
 ***These missions are currently in early release***
 
-Only a single mission type, "Combat Patrol" is available. 
+Only two mission types, "Combat Patrol" and "Major Push" are available. 
 
-For those using these missions, please let me know what works, what doesn’t and what could be done better in each 
+For those using these missions please let me know what works, what doesn’t and what could be done better in each 
 mission. I have not tested every single map, so there may still be some outstanding issues with some maps.
 
 If you would like to contribute to the testing / improvement of these missions, please reach out to me on Discord 
@@ -19,45 +19,49 @@ If you would like to contribute to the testing / improvement of these missions, 
 
 I will be releasing a mission type as a group, playable across all biomes and on as many maps as possible. This means there will be some time between releases as the next set is developed holistically.
 
-The mission types and their status are:
+## **Mission Types and Status**
 
-+ 1	  Combat Patrol - Available
-+ 2	  Major Push - Full map suite in active development
-+ 3	  Rapid Advance - Initial map tested and working
-+ 4	  Planetary Landing - Initial map tested and working
-+ 5	  Planetary Evacuation - Initial map tested and working
-+ 6	  Complex Assignment - Initial map tested and working
-+ 7	  Contested Ground - Initial map tested and working
-+ 8	  Reconnaissance - Initial map tested and working
-+ 9	  Scout Hunt - Initial map tested and working
-+ 10	Prevent the Landing - Initial map tested and working
-+ 11	Prevent the Evacuation - Initial map tested and working
-+ 12	The Vice - Initial map tested and working
-+ 13	By the Sword - Initial map tested and working
++ 1 Combat Patrol - Available in new multi-type mission shape
++ 2 Major Push - Available. with three target-site contracts and the two target-site contracts.
++ 3 Rapid Advance - Next release
++ 4 Planetary Landing - Shape successfully tested
++ 5 Planetary Evacuation - Shape successfully tested
++ 6 Complex Assignment - Shape successfully tested
++ 7 Contested Ground - Shape successfully tested
++ 8 Reconnaissance - Shape successfully tested
++ 9 Scout Hunt - Shape successfully tested
++ 10 Prevent the Landing - Shape successfully tested
++ 11 Prevent the Evacuation - Shape successfully tested
++ 12 The Vice - Shape successfully tested
++ 13 By the Sword - Shape successfully tested
 
-Combat Patrol appears on the normal contract list when a world's difficulty window includes 2, 5, or 8 and that biome has a map. It is not a flashpoint. 
+1. Drag the `MoreMissions` and `MissionControl` folders into your `Mods` folder and overwrite when asked.
 
-## Installation
+2. If an earlier More Missions download left `Mods\MissionControl\overrides\enums\ContractType.json` in place, delete that file. This package no longer includes it. The contract types load from `MoreMissions\enums\ContractType.json`. 
 
-Drag and drop the folders into your mods folder and overwrite when asked to do so.
+3. Also delete `Mods\MoreMissions\MoreMissions.next18.dll` if it is still there. The mod loads `MoreMissions.next37.dll`.
 
-In your existing Mods/MissionControl/settings.json, add the six names below to ExcludeContractTypes under RandomSpawns, AdditionalLances, ExtendedLances, and DynamicWithdraw. Do not add them to HotDropProtection or ExtendedBoundaries. This package does not include a settings.json.
+4. As this package does not include a `settings.json`, to have missions work as designed, in your existing `Mods\MissionControl\settings.json`, add these names to `ExcludeContractTypes` under `RandomSpawns`, `AdditionalLances`, `ExtendedLances`, and `DynamicWithdraw`.  
 
-Names to add: CombatPatrolD2, CombatPatrolD5, CombatPatrolD8, and the Sunken Hills types CombatPatrolSunkenD2, CombatPatrolSunkenD5, and CombatPatrolSunkenD8.
+Names to add: Add after "Warzone" as follows (don't forget to add the comma after Warzone):
+                                                              ,
+                                                      "CombatPatrol",
+                                                      "CombatPatrolD2",
+                                                      "CombatPatrolD5",
+                                                      "CombatPatrolD8",
+                                                      "CombatPatrolSunkenD2",
+                                                      "CombatPatrolSunkenD5",
+                                                      "CombatPatrolSunkenD8"
 
-Combat Patrol uses the drop zone on the layer. In Mods/CustomUnits/mod.json, ManualDeployForbidContractTypes should include CombatPatrol and the six names above.
+5. These contracts use the drop zone on the layer. In `Mods\CustomUnits\mod.json`, `ManualDeployForbidContractTypes` should include the same names in the way outlined above.
 
-# Depends On
+6. Close the game, delete `Mods\.modtek\Cache`, and restart.
 
-The mod depends on the following:
+## Depends On
 
 - ModTek
-
 - Mission Control
-
-# Combat Patrol in this package
-
-The files in this package are Combat Patrol mission type only. The draw uses six types, all named Combat Patrol: CombatPatrolD2, CombatPatrolD5, CombatPatrolD8, and the Sunken Hills types CombatPatrolSunkenD2, CombatPatrolSunkenD5, and CombatPatrolSunkenD8. MoreMissions copies the chosen map's title and description onto the card, and it sets the objective round counts to that map.
+- CustomUnits
 
 # New Mission Types
 
@@ -69,9 +73,19 @@ The files in this package are Combat Patrol mission type only. The draw uses six
 
 Combat Patrol sees you on a time limited run where you will face a series of foes and targets, while also being harassed from afar. The mission seeks to maintain constant tension through the timer requirements while also forcing you to balance quick timer completion with destruction of targets. Not all targets are Primary Objectives, though all timer locations are.
 
+**Release Notes**
+
+Combat Patrol has four potential shapes, all of which look identical on the contract board. These shapes are
+- Recon: Standard missions shape - run a fast paced recon patrol
+- Combat: Added battles to recon - your orders change from recon to recon and eliminate
+- Allied: On top of Combat and Recon, the enemy now has allied forces you need to ID and deal with
+- ComStar: ComStar have crashed the party and make for a very challenging opponent.
+
+The weights are 40 percent Recon, 40 percent Combat, 15 percent an allied lance, and 5 percent a ComStar lance when you accept a contract, and you will not know until halfway through the mission what you are actually facing. 
+
 **Mission Length**
 
-Moderate. The need to move quickly, with new objectives popping up, has you move through the mission with speed.
+Moderate to Long. The need to move quickly, with new objectives popping up, has you move through the mission with speed.
 
 **Lance Composition Advisory**
 
@@ -90,6 +104,12 @@ This was the first of the new missions that were designed and was something of a
 **Mission Overview**
 
 Major push is designed to simulate a large advance, with allied support, against multiple enemy installations. Though the mission feels easy enough to begin with, the pressure slowly mounts, with more foes arriving over time and the effect of damage and declining ammunition loads becoming critical towards the end of the mission. The biggest rewards have the biggest risk, coming late in the battle and can be worth the effort if you succeed, or bring you to ruin if you do not.
+
+**Release Notes**
+
+Major Push uses two contract types, both named Major Push. One is the three-site contract and one is the two-site contract. The pay multiplier is 1.4.
+
+This mission shape is based on the work of the BTA team on Defence in Depth, inverting their defensive posture into an offensive one with additional problems to deal with.
 
 **Mission Length**
 
@@ -348,3 +368,12 @@ Heavy enemy and more numerous medium former allies will make for an interesting 
 **Designer Thoughts**
 
 Being betrayed on the field due to circumstance greatly changes the dynamic of this mission. Do you give into anger and smash your former allies, or focus on the real enemy and then leg it for the evac to sort things out post-mission. The former is easier, but the latter ensures a better payout.
+
+##AI Use Note
+
+M mods use AI in some way, as noted below:
+Art: Exisiting BattleTech art is used where ever possible, as is other art I create myself. Only where those two points cannot cover a mod's needs are AI art assets used. 
+Creative Writing:: None. I do all of my own writing, though AI is sometimes used to assemble my prewritten text elements into larger combinations for me.
+Music and Audio: No.
+Video: No.
+Code: AI invloved.
