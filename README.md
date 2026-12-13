@@ -51,7 +51,9 @@ Names to add: Add after "Warzone" as follows (don't forget to add the comma afte
                                                       "CombatPatrolD8",
                                                       "CombatPatrolSunkenD2",
                                                       "CombatPatrolSunkenD5",
-                                                      "CombatPatrolSunkenD8"
+                                                      "CombatPatrolSunkenD8".
+                                                      "MajorPush",
+                                                      "MajorPushTwo"
 
 5. These contracts use the drop zone on the layer. In `Mods\CustomUnits\mod.json`, `ManualDeployForbidContractTypes` should include the same names in the way outlined above.
 
