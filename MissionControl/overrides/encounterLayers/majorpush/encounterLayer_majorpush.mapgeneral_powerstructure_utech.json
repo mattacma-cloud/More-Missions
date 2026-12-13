@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_powerStructure_uTech.f335c30b-f24f-5d68-b771-d85c565d17a2",
+  "MapID": "mapGeneral_powerStructure_uTech",
+  "Name": "encMC_MajorPush_PowerStructure",
+  "FriendlyName": "Power Structure",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "f335c30b-f24f-5d68-b771-d85c565d17a2",
+  "TagSetID": "mapGeneral_powerStructure_uTech.f335c30b-f24f-5d68-b771-d85c565d17a2",
+  "IncludeInBuild": "1"
+}

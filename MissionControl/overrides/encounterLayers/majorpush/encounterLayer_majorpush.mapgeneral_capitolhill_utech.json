@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_capitolHill_uTech.77689693-81a4-51eb-9bf6-4fe39f054d29",
+  "MapID": "mapGeneral_capitolHill_uTech",
+  "Name": "encMC_MajorPush_CapitolHill",
+  "FriendlyName": "Capitol Hill",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "77689693-81a4-51eb-9bf6-4fe39f054d29",
+  "TagSetID": "mapGeneral_capitolHill_uTech.77689693-81a4-51eb-9bf6-4fe39f054d29",
+  "IncludeInBuild": "1"
+}

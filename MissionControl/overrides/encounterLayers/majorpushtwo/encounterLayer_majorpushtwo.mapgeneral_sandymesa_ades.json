@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_sandyMesa_aDes.1633cb57-8009-5fb8-b2d2-3166edb63558",
+  "MapID": "mapGeneral_sandyMesa_aDes",
+  "Name": "encMC_MajorPushTwo_SandyMesa",
+  "FriendlyName": "Sandy Mesa",
+  "Description": "Major Push two-site layer. Type 18021. No Charlie.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "1633cb57-8009-5fb8-b2d2-3166edb63558",
+  "TagSetID": "mapGeneral_sandyMesa_aDes.1633cb57-8009-5fb8-b2d2-3166edb63558",
+  "IncludeInBuild": "1"
+}

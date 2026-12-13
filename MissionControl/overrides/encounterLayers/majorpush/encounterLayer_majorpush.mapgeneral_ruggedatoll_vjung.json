@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_ruggedAtoll_vJung.fbdc1af5-2fe6-55e3-b249-478202ee2943",
+  "MapID": "mapGeneral_ruggedAtoll_vJung",
+  "Name": "encMC_MajorPush_RuggedAtoll",
+  "FriendlyName": "Rugged Atoll",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "fbdc1af5-2fe6-55e3-b249-478202ee2943",
+  "TagSetID": "mapGeneral_ruggedAtoll_vJung.fbdc1af5-2fe6-55e3-b249-478202ee2943",
+  "IncludeInBuild": "1"
+}

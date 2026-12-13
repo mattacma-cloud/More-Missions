@@ -58,7 +58,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_1_Occupy')].Children[?(@.Name == 'Objective_Leg_1')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 1 \u2014 7 rounds, lance",
+        "Title": "Waypoint 1 — 7 rounds, lance",
         "Description": "Reach Waypoint 1 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -83,7 +83,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_2_Occupy')].Children[?(@.Name == 'Objective_Leg_2')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 2 \u2014 1 rounds, lance",
+        "Title": "Waypoint 2 — 1 rounds, lance",
         "Description": "Reach Waypoint 2 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": false
@@ -108,7 +108,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_3_Occupy')].Children[?(@.Name == 'Objective_Leg_3')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 2 \u2014 13 rounds, lance",
+        "Title": "Waypoint 2 — 13 rounds, lance",
         "Description": "Reach Waypoint 2 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -133,7 +133,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_4_Occupy')].Children[?(@.Name == 'Objective_Leg_4')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 4 \u2014 1 rounds, lance",
+        "Title": "Waypoint 4 — 1 rounds, lance",
         "Description": "Reach Waypoint 4 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": false
@@ -158,7 +158,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_5_Occupy')].Children[?(@.Name == 'Objective_Leg_5')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 3 \u2014 7 rounds, lance",
+        "Title": "Waypoint 3 — 7 rounds, lance",
         "Description": "Reach Waypoint 3 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -198,12 +198,12 @@
             "z": -560.7
           }
         },
-        "PreciseSpawnPoints": true,
+        "PreciseSpawnPoints": false,
         "SpawnPointPositions": {
           "32c009c0-6533-4410-8ccd-620fc87f9072": {
             "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
+            "y": -26.29,
+            "z": 16.0
           }
         },
         "MountOn": {}
@@ -263,8 +263,8 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Exit_Mission')].Children[?(@.Name == 'Objective_Exit_Mission')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Dust-off \u2014 8 rounds",
-        "NumberOfUnitsToOccupy": 1,
+        "Title": "Dust-off — 8 rounds",
+        "NumberOfUnitsToOccupy": 4,
         "UseDropship": false
       }
     },
@@ -275,9 +275,9 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": -686.0,
-            "y": 110.23,
-            "z": -560.0
+            "x": -182.87,
+            "y": 87.44,
+            "z": 211.71
           }
         },
         "Radius": 120.0,
@@ -328,6 +328,20 @@
         },
         "Width": 2000,
         "Length": 2000
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Fight_Order')].Children[?(@.Name == 'Region_Fight_Order')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -864.0,
+            "y": 115.36,
+            "z": -688.0
+          }
+        }
       }
     },
     {
@@ -438,6 +452,11 @@
       "Path": "Triggers[?(@.Name == 'Trigger_Leg_1_Success')].Results",
       "Action": "Replace",
       "Value": [
+        {
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "c2f25b04-333f-44ae-8418-2fad15a3125c",
+          "CompletionType": "Succeed"
+        },
         {
           "Type": "Dialogue",
           "DialogueGuid": "b28e2440-27ec-4bc9-9a4f-721323653543"
@@ -620,8 +639,9 @@
       "Action": "Replace",
       "Value": [
         {
-          "Type": "Dialogue",
-          "DialogueGuid": "7db35656-45bc-4a78-aa7f-7a91e0f45a6d"
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "1cdd0efa-365c-4f25-a493-1ef1808ec3f5",
+          "CompletionType": "Succeed"
         },
         {
           "Type": "SetStatus",
@@ -708,6 +728,22 @@
           "Status": "Success"
         }
       ]
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech')].Children[?(@.Name == 'Objective_Event_Mech')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Tank')].Children[?(@.Name == 'Objective_Event_Tank')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
     }
   ]
 }

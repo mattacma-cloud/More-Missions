@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_centralPond_uTech.58f0c8ac-1e21-5a49-b598-f3de97b9ac7a",
+  "MapID": "mapGeneral_centralPond_uTech",
+  "Name": "encMC_MajorPushTwo_CentralPond",
+  "FriendlyName": "Central Pond",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "58f0c8ac-1e21-5a49-b598-f3de97b9ac7a",
+  "TagSetID": "mapGeneral_centralPond_uTech.58f0c8ac-1e21-5a49-b598-f3de97b9ac7a",
+  "IncludeInBuild": "1"
+}

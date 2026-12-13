@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_highway_vLow.ef3b73dd-bc1d-5575-a847-2ede2a7ff29f",
+  "MapID": "mapGeneral_highway_vLow",
+  "Name": "encMC_MajorPush_Highway",
+  "FriendlyName": "Highway",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "ef3b73dd-bc1d-5575-a847-2ede2a7ff29f",
+  "TagSetID": "mapGeneral_highway_vLow.ef3b73dd-bc1d-5575-a847-2ede2a7ff29f",
+  "IncludeInBuild": "1"
+}

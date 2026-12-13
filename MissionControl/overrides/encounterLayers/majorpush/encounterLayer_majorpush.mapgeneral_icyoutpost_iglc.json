@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_icyOutpost_iGlc.c55b801b-b0c3-554a-9dba-db011817b464",
+  "MapID": "mapGeneral_icyOutpost_iGlc",
+  "Name": "encMC_MajorPush_IcyOutpost",
+  "FriendlyName": "Icy Outpost",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "c55b801b-b0c3-554a-9dba-db011817b464",
+  "TagSetID": "mapGeneral_icyOutpost_iGlc.c55b801b-b0c3-554a-9dba-db011817b464",
+  "IncludeInBuild": "1"
+}

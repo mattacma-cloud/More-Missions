@@ -58,7 +58,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_1_Occupy')].Children[?(@.Name == 'Objective_Leg_1')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 1 \u2014 5 rounds, lance",
+        "Title": "Waypoint 1 — 5 rounds, lance",
         "Description": "Reach Waypoint 1 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -83,7 +83,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_2_Occupy')].Children[?(@.Name == 'Objective_Leg_2')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 2 \u2014 8 rounds, lance",
+        "Title": "Waypoint 2 — 8 rounds, lance",
         "Description": "Reach Waypoint 2 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -108,7 +108,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_3_Occupy')].Children[?(@.Name == 'Objective_Leg_3')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 3 \u2014 7 rounds, lance",
+        "Title": "Waypoint 3 — 7 rounds, lance",
         "Description": "Reach Waypoint 3 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -133,7 +133,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_4_Occupy')].Children[?(@.Name == 'Objective_Leg_4')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 4 \u2014 6 rounds, lance",
+        "Title": "Waypoint 4 — 6 rounds, lance",
         "Description": "Reach Waypoint 4 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -158,7 +158,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_5_Occupy')].Children[?(@.Name == 'Objective_Leg_5')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 5 \u2014 7 rounds, lance",
+        "Title": "Waypoint 5 — 7 rounds, lance",
         "Description": "Reach Waypoint 5 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -201,7 +201,7 @@
             "z": 369.86
           }
         },
-        "PreciseSpawnPoints": true,
+        "PreciseSpawnPoints": false,
         "SpawnPointPositions": {
           "32c009c0-6533-4410-8ccd-620fc87f9072": {
             "x": 0.0,
@@ -209,22 +209,26 @@
             "z": 0.0
           },
           "ff985402-4ea4-4b27-b338-5b2f7f9cfb30": {
-            "x": 111.69,
+            "x": 0.0,
             "y": 0.0,
-            "z": 67.21
+            "z": 0.0
           },
           "7fbe1871-2243-449b-b320-b9d47ce9a131": {
-            "x": -144.3,
+            "x": 0.0,
             "y": 0.0,
-            "z": 118.14
+            "z": 0.0
           },
           "a8507740-f088-44b5-bbf0-d36179786637": {
-            "x": -455.8,
-            "y": 0.0,
-            "z": -666.16
+            "x": 0.0,
+            "y": -22.89,
+            "z": 36.0
           }
         },
-        "MountOn": {}
+        "MountOn": {
+          "32c009c0-6533-4410-8ccd-620fc87f9072": "PlotParent/Basin Base Turret Foundations/PlotVariant1/envPrfFndn_turretTowerMount (1)",
+          "ff985402-4ea4-4b27-b338-5b2f7f9cfb30": "PlotParent/Basin Base Turret Foundations/PlotVariant1/envPrfFndn_turretTowerMount (2)",
+          "7fbe1871-2243-449b-b320-b9d47ce9a131": "PlotParent/Basin Base Turret Foundations/PlotVariant1/envPrfFndn_turretTowerMount (4)"
+        }
       }
     },
     {
@@ -234,9 +238,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 944.0,
-            "y": 198.42,
-            "z": -736.0
+            "x": 885.4, "y": 187.01, "z": -934.1
           }
         }
       }
@@ -248,9 +250,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 64.0,
-            "y": 140.98,
-            "z": -864.0
+            "x": 799.4, "y": 188.91, "z": -896.2
           }
         }
       }
@@ -262,9 +262,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": -192.0,
-            "y": 178.77,
-            "z": -800.0
+            "x": -227.8, "y": 190.34, "z": -620.8
           }
         }
       }
@@ -309,8 +307,8 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Exit_Mission')].Children[?(@.Name == 'Objective_Exit_Mission')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Dust-off \u2014 3 rounds",
-        "NumberOfUnitsToOccupy": 1,
+        "Title": "Dust-off — 3 rounds",
+        "NumberOfUnitsToOccupy": 4,
         "UseDropship": false
       }
     },
@@ -321,9 +319,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 556.0,
-            "y": 105.43,
-            "z": -480.0
+            "x": -116.36, "y": 187.13, "z": -424.02
           }
         },
         "Radius": 120.0,
@@ -374,6 +370,20 @@
         },
         "Width": 2000,
         "Length": 2000
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Fight_Order')].Children[?(@.Name == 'Region_Fight_Order')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": 800.0,
+            "y": 92.44,
+            "z": 48.0
+          }
+        }
       }
     },
     {
@@ -739,6 +749,11 @@
       "Action": "Replace",
       "Value": [
         {
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "c2f25b04-333f-44ae-8418-2fad15a3125c",
+          "CompletionType": "Succeed"
+        },
+        {
           "Type": "Dialogue",
           "DialogueGuid": "a11e5004-0005-4c00-a000-000000000005"
         },
@@ -827,8 +842,9 @@
       "Action": "Replace",
       "Value": [
         {
-          "Type": "Dialogue",
-          "DialogueGuid": "7db35656-45bc-4a78-aa7f-7a91e0f45a6d"
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "b22e6007-0006-4c00-b000-000000000006",
+          "CompletionType": "Succeed"
         },
         {
           "Type": "SetStatus",
@@ -915,6 +931,30 @@
           "Status": "Success"
         }
       ]
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Tank')].Children[?(@.Name == 'Objective_Event_Tank')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Gain visual confirmation of enemy mech lance",
+        "Description": "See the enemy mech lance. Killing it is not required."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech')].Children[?(@.Name == 'Objective_Event_Mech')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech_2')].Children[?(@.Name == 'Objective_Event_Mech_2')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
     }
   ]
 }

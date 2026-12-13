@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_rockyMesas_aDes.1f021086-a374-55b4-9693-26fbbfb162cd",
+  "MapID": "mapGeneral_rockyMesas_aDes",
+  "Name": "encMC_MajorPush_RockyMesas",
+  "FriendlyName": "Rocky Mesas",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "1f021086-a374-55b4-9693-26fbbfb162cd",
+  "TagSetID": "mapGeneral_rockyMesas_aDes.1f021086-a374-55b4-9693-26fbbfb162cd",
+  "IncludeInBuild": "1"
+}

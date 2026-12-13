@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_lushIsthmus_vJung.425e548f-3b6c-51b4-a885-e1523363e0f6",
+  "MapID": "mapGeneral_lushIsthmus_vJung",
+  "Name": "encMC_MajorPush_LushIsthmus",
+  "FriendlyName": "Lush Isthmus",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "425e548f-3b6c-51b4-a885-e1523363e0f6",
+  "TagSetID": "mapGeneral_lushIsthmus_vJung.425e548f-3b6c-51b4-a885-e1523363e0f6",
+  "IncludeInBuild": "1"
+}

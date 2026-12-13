@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_toxicMire_aBad.9ab4170d-97ac-5a77-9b00-9dc3f151de96",
+  "MapID": "mapGeneral_toxicMire_aBad",
+  "Name": "encMC_MajorPush_ToxicMire",
+  "FriendlyName": "Toxic Mire",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "9ab4170d-97ac-5a77-9b00-9dc3f151de96",
+  "TagSetID": "mapGeneral_toxicMire_aBad.9ab4170d-97ac-5a77-9b00-9dc3f151de96",
+  "IncludeInBuild": "1"
+}

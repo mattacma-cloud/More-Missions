@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_theMine_aDes.ccb2ddb4-309f-56f9-89d3-7b8a38262633",
+  "MapID": "mapGeneral_theMine_aDes",
+  "Name": "encMC_MajorPushTwo_TheMine",
+  "FriendlyName": "The Mine",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "ccb2ddb4-309f-56f9-89d3-7b8a38262633",
+  "TagSetID": "mapGeneral_theMine_aDes.ccb2ddb4-309f-56f9-89d3-7b8a38262633",
+  "IncludeInBuild": "1"
+}

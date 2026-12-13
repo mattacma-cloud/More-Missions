@@ -9,6 +9,16 @@
       "name": "Combat Patrol Sunken Hills",
       "shellId": "CombatPatrol_SunkenHills_D{difficulty}",
       "plateId": "CombatPatrol_{mapId}_D{difficulty}"
+    },
+    {
+      "name": "Major Push",
+      "shellId": "MajorPush_Procedural_D{difficulty}",
+      "plateId": "MajorPush_{mapId}_D{difficulty}"
+    },
+    {
+      "name": "Major Push Two",
+      "shellId": "MajorPushTwo_Procedural_D{difficulty}",
+      "plateId": "MajorPushTwo_{mapId}_D{difficulty}"
     }
   ]
 }

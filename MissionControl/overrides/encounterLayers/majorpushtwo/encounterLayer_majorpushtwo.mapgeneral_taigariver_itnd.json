@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_taigaRiver_iTnd.341eba54-b598-5355-9e72-566e69e1a7ed",
+  "MapID": "mapGeneral_taigaRiver_iTnd",
+  "Name": "encMC_MajorPushTwo_TaigaRiver",
+  "FriendlyName": "Taiga River",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "341eba54-b598-5355-9e72-566e69e1a7ed",
+  "TagSetID": "mapGeneral_taigaRiver_iTnd.341eba54-b598-5355-9e72-566e69e1a7ed",
+  "IncludeInBuild": "1"
+}

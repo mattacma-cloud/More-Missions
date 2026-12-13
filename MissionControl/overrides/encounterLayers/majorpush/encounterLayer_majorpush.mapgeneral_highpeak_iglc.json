@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_highPeak_iGlc.93786f3b-9b71-5894-9d5f-fd79b4212fdf",
+  "MapID": "mapGeneral_highPeak_iGlc",
+  "Name": "encMC_MajorPush_HighPeak",
+  "FriendlyName": "High Peak",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "93786f3b-9b71-5894-9d5f-fd79b4212fdf",
+  "TagSetID": "mapGeneral_highPeak_iGlc.93786f3b-9b71-5894-9d5f-fd79b4212fdf",
+  "IncludeInBuild": "1"
+}

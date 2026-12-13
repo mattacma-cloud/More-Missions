@@ -652,7 +652,7 @@
             "Player 1"
           ],
           "RequiredTagsOnOpposingUnit": [],
-          "NumberOfUnitsToOccupy": 1,
+          "NumberOfUnitsToOccupy": 4,
           "DurationToOccupy": 0,
           "DurationType": "AfterMoveComplete",
           "ProgressFormat": "[unitsOccupyingSoFar]/[numberOfUnitsToOccupy] 'Mech(s)",
@@ -673,6 +673,182 @@
       ]
     },
     {
+      "Name": "Chunk_Fight_Order",
+      "Type": "Chunk",
+      "SubType": "Container",
+      "Guid": "a11b6e01-6e11-4a1e-9c31-0a11b6e0c001",
+      "StartingStatus": "Inactive",
+      "Children": [
+        {
+          "Name": "Objective_Fight_Order",
+          "Type": "Objective",
+          "SubType": "OccupyRegion",
+          "Description": "",
+          "Guid": "a11b6e02-6e11-4a1e-9c31-0a11b6e0c002",
+          "ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+          "Title": "Destroy every hunting lance",
+          "Priority": 1,
+          "DisplayToUser": true,
+          "IsPrimaryObjective": false,
+          "RegionGuid": "a11b6e03-6e11-4a1e-9c31-0a11b6e0c003",
+          "LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+          "RequiredTagsOnUnit": [
+            "Player 1"
+          ],
+          "RequiredTagsOnOpposingUnit": [],
+          "NumberOfUnitsToOccupy": 1,
+          "DurationToOccupy": 0,
+          "DurationType": "AfterMoveComplete",
+          "ProgressFormat": "hunting lances",
+          "UseDropship": false
+        },
+        {
+          "Name": "Region_Fight_Order",
+          "Type": "Region",
+          "SubType": "Normal",
+          "Description": "",
+          "Guid": "a11b6e03-6e11-4a1e-9c31-0a11b6e0c003",
+          "Radius": 1.0,
+          "RegionDefId": "regionDef_TargetZone",
+          "ObjectiveGuid": "a11b6e02-6e11-4a1e-9c31-0a11b6e0c002",
+          "ShowHexWhenActive": false,
+          "AlwaysShowRegionWhenActive": false,
+          "Position": {
+            "Type": "World",
+            "Value": { "x": 5000.0, "y": 0.0, "z": 5000.0 }
+          }
+        }
+      ]
+    },
+    {
+      "Name": "Chunk_Variant_Allied",
+      "Type": "Chunk",
+      "SubType": "Container",
+      "Guid": "a11b6e11-6e11-4a1e-9c31-0a11b6e0c011",
+      "StartingStatus": "Inactive",
+      "Children": [
+        {
+          "Name": "Spawner_Variant_Allied",
+          "Type": "Spawner",
+          "SubType": "SimpleLance",
+          "Description": "",
+          "Guid": "a11b6e12-6e11-4a1e-9c31-0a11b6e0c012",
+          "Team": "TargetAlly",
+          "SpawnPointGuids": [
+            "a11b6e14-6e11-4a1e-9c31-0a11b6e0c014",
+            "a11b6e15-6e11-4a1e-9c31-0a11b6e0c015",
+            "a11b6e16-6e11-4a1e-9c31-0a11b6e0c016",
+            "a11b6e17-6e11-4a1e-9c31-0a11b6e0c017"
+          ],
+          "SpawnPointPositions": {
+            "a11b6e14-6e11-4a1e-9c31-0a11b6e0c014": { "x": 0.0, "y": 0.0, "z": 0.0 },
+            "a11b6e15-6e11-4a1e-9c31-0a11b6e0c015": { "x": 16.0, "y": 0.0, "z": -24.0 },
+            "a11b6e16-6e11-4a1e-9c31-0a11b6e0c016": { "x": -16.0, "y": 0.0, "z": -24.0 },
+            "a11b6e17-6e11-4a1e-9c31-0a11b6e0c017": { "x": 0.0, "y": 0.0, "z": -48.0 }
+          },
+          "SpawnPointRotations": {},
+          "MountOn": {},
+          "SpawnType": "Instant",
+          "SpawnUnitTypeHint": "Mech",
+          "PreciseSpawnPoints": false,
+          "AlertLanceOnSpawn": true,
+          "DefaultDetectionRange": 360.0,
+          "Tags": [
+            "variant_allied",
+            "lance_type_mech"
+          ],
+          "AI": [
+            {
+              "Type": "MagicKnowledgeByTag",
+              "Action": "Add",
+              "Tags": [
+                "Player 1"
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Objective_Variant_Allied",
+          "Type": "Objective",
+          "SubType": "DestroyLance",
+          "Description": "",
+          "Guid": "a11b6e13-6e11-4a1e-9c31-0a11b6e0c013",
+          "ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+          "Title": "Destroy the second faction lance",
+          "Priority": 1,
+          "DisplayToUser": true,
+          "IsPrimaryObjective": false,
+          "LanceToDestroyGuid": "a11b6e12-6e11-4a1e-9c31-0a11b6e0c012"
+        }
+      ]
+    },
+    {
+      "Name": "Chunk_Variant_Surprise",
+      "Type": "Chunk",
+      "SubType": "Container",
+      "Guid": "a11b6e21-6e11-4a1e-9c31-0a11b6e0c021",
+      "StartingStatus": "Inactive",
+      "Children": [
+        {
+          "Name": "Spawner_Variant_Surprise",
+          "Type": "Spawner",
+          "SubType": "SimpleLance",
+          "Description": "",
+          "Guid": "a11b6e22-6e11-4a1e-9c31-0a11b6e0c022",
+          "Team": "HostileToAll",
+          "SpawnPointGuids": [
+            "a11b6e24-6e11-4a1e-9c31-0a11b6e0c024",
+            "a11b6e25-6e11-4a1e-9c31-0a11b6e0c025",
+            "a11b6e26-6e11-4a1e-9c31-0a11b6e0c026",
+            "a11b6e27-6e11-4a1e-9c31-0a11b6e0c027",
+            "a11b6e28-6e11-4a1e-9c31-0a11b6e0c028",
+            "a11b6e29-6e11-4a1e-9c31-0a11b6e0c029"
+          ],
+          "SpawnPointPositions": {
+            "a11b6e24-6e11-4a1e-9c31-0a11b6e0c024": { "x": 0.0, "y": 0.0, "z": 0.0 },
+            "a11b6e25-6e11-4a1e-9c31-0a11b6e0c025": { "x": 16.0, "y": 0.0, "z": -24.0 },
+            "a11b6e26-6e11-4a1e-9c31-0a11b6e0c026": { "x": -16.0, "y": 0.0, "z": -24.0 },
+            "a11b6e27-6e11-4a1e-9c31-0a11b6e0c027": { "x": 0.0, "y": 0.0, "z": -48.0 },
+            "a11b6e28-6e11-4a1e-9c31-0a11b6e0c028": { "x": 16.0, "y": 0.0, "z": -72.0 },
+            "a11b6e29-6e11-4a1e-9c31-0a11b6e0c029": { "x": -16.0, "y": 0.0, "z": -72.0 }
+          },
+          "SpawnPointRotations": {},
+          "MountOn": {},
+          "SpawnType": "Instant",
+          "SpawnUnitTypeHint": "Mech",
+          "PreciseSpawnPoints": false,
+          "AlertLanceOnSpawn": true,
+          "DefaultDetectionRange": 360.0,
+          "Tags": [
+            "variant_surprise",
+            "lance_type_mech"
+          ],
+          "AI": [
+            {
+              "Type": "MagicKnowledgeByTag",
+              "Action": "Add",
+              "Tags": [
+                "Player 1"
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Objective_Variant_Surprise",
+          "Type": "Objective",
+          "SubType": "DestroyLance",
+          "Description": "",
+          "Guid": "a11b6e23-6e11-4a1e-9c31-0a11b6e0c023",
+          "ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+          "Title": "Destroy the ComStar lance",
+          "Priority": 1,
+          "DisplayToUser": true,
+          "IsPrimaryObjective": false,
+          "LanceToDestroyGuid": "a11b6e22-6e11-4a1e-9c31-0a11b6e0c022"
+        }
+      ]
+    },
+    {
       "Name": "Chunk_DefaultDialogue",
       "Type": "Chunk",
       "SubType": "Dialogue",
@@ -685,6 +861,78 @@
           "Guid": "f7e65b8c-6927-4a2a-baf2-04fe19319c7a",
           "ShowGizmoHint": false,
           "ShowOnlyOnce": true
+        },
+        {
+          "Name": "Dialogue_Fight_Hold",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e01-6e11-4a1e-9c31-0a11b6e0d001",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Fight_Clear",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e02-6e11-4a1e-9c31-0a11b6e0d002",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Fight_Done",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e03-6e11-4a1e-9c31-0a11b6e0d003",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Allied_Appear",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e04-6e11-4a1e-9c31-0a11b6e0d004",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Allied_Hold",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e05-6e11-4a1e-9c31-0a11b6e0d005",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Allied_Clear",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e06-6e11-4a1e-9c31-0a11b6e0d006",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Surprise_Appear",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e07-6e11-4a1e-9c31-0a11b6e0d007",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
+        },
+        {
+          "Name": "Dialogue_Surprise_Clear",
+          "Type": "Dialogue",
+          "SubType": "Simple",
+          "Description": "",
+          "Guid": "b11b6e08-6e11-4a1e-9c31-0a11b6e0d008",
+          "ShowGizmoHint": false,
+          "ShowOnlyOnce": false
         },
         {
           "Name": "Dialogue_MissionSuccess",

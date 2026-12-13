@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_barterTown_aDes.d9978917-c3be-5720-8455-12fbc433c92f",
+  "MapID": "mapGeneral_barterTown_aDes",
+  "Name": "encMC_MajorPush_BarterTown",
+  "FriendlyName": "Barter Town",
+  "Description": "Major Push three-site layer. Type 18020.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "d9978917-c3be-5720-8455-12fbc433c92f",
+  "TagSetID": "mapGeneral_barterTown_aDes.d9978917-c3be-5720-8455-12fbc433c92f",
+  "IncludeInBuild": "1"
+}

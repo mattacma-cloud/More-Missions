@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_bluffs_vHigh.399788f8-0228-5dcd-8920-3311f6016499",
+  "MapID": "mapGeneral_bluffs_vHigh",
+  "Name": "encMC_MajorPush_Bluffs",
+  "FriendlyName": "Bluffs",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "399788f8-0228-5dcd-8920-3311f6016499",
+  "TagSetID": "mapGeneral_bluffs_vHigh.399788f8-0228-5dcd-8920-3311f6016499",
+  "IncludeInBuild": "1"
+}

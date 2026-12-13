@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_splitRange_iGlc.1cc6ae4f-7bdd-5255-9ff2-4c5a865e5d83",
+  "MapID": "mapGeneral_splitRange_iGlc",
+  "Name": "encMC_MajorPush_SplitRange",
+  "FriendlyName": "Split Range",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "1cc6ae4f-7bdd-5255-9ff2-4c5a865e5d83",
+  "TagSetID": "mapGeneral_splitRange_iGlc.1cc6ae4f-7bdd-5255-9ff2-4c5a865e5d83",
+  "IncludeInBuild": "1"
+}

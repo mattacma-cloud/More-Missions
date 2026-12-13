@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_escarpmentValley_vLow.cb9b7b17-c12f-5062-87d5-e4685749e57e",
+  "MapID": "mapGeneral_escarpmentValley_vLow",
+  "Name": "encMC_MajorPush_EscarpmentValley",
+  "FriendlyName": "Escarpment Valley",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "cb9b7b17-c12f-5062-87d5-e4685749e57e",
+  "TagSetID": "mapGeneral_escarpmentValley_vLow.cb9b7b17-c12f-5062-87d5-e4685749e57e",
+  "IncludeInBuild": "1"
+}

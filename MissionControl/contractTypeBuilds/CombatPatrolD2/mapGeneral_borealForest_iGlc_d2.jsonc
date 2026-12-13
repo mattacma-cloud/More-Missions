@@ -186,9 +186,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 176.0,
-            "y": 151.26,
-            "z": 944.0
+            "x": -267.6, "y": 133.61, "z": 514.7
           }
         }
       }
@@ -241,7 +239,7 @@
       "Action": "ObjectMerge",
       "Value": {
         "Title": "Dust-off \u2014 6 rounds",
-        "NumberOfUnitsToOccupy": 1,
+        "NumberOfUnitsToOccupy": 4,
         "UseDropship": false
       }
     },
@@ -252,9 +250,9 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 408.0,
-            "y": 137.71,
-            "z": 350.0
+            "x": 432.02,
+            "y": 140.01,
+            "z": 358.00
           }
         },
         "Radius": 120.0,
@@ -305,6 +303,20 @@
         },
         "Width": 2000,
         "Length": 2000
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Fight_Order')].Children[?(@.Name == 'Region_Fight_Order')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -432.0,
+            "y": 111.11,
+            "z": 432.0
+          }
+        }
       }
     },
     {
@@ -597,8 +609,9 @@
       "Action": "Replace",
       "Value": [
         {
-          "Type": "Dialogue",
-          "DialogueGuid": "7db35656-45bc-4a78-aa7f-7a91e0f45a6d"
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "b22e6007-0006-4c00-b000-000000000006",
+          "CompletionType": "Succeed"
         },
         {
           "Type": "SetStatus",
@@ -685,6 +698,22 @@
           "Status": "Success"
         }
       ]
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Tank')].Children[?(@.Name == 'Objective_Event_Tank')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Gain visual confirmation of enemy mech lance",
+        "Description": "See the enemy mech lance. Killing it is not required."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech_2')].Children[?(@.Name == 'Objective_Event_Mech_2')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_tropicalCove_vJung.f2b15bdc-ee78-5d74-bec8-aff62ac94b2a",
+  "MapID": "mapGeneral_tropicalCove_vJung",
+  "Name": "encMC_MajorPush_TropicalCove",
+  "FriendlyName": "Tropical Cove",
+  "Description": "Major Push three-site layer. Type 18020.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "f2b15bdc-ee78-5d74-bec8-aff62ac94b2a",
+  "TagSetID": "mapGeneral_tropicalCove_vJung.f2b15bdc-ee78-5d74-bec8-aff62ac94b2a",
+  "IncludeInBuild": "1"
+}

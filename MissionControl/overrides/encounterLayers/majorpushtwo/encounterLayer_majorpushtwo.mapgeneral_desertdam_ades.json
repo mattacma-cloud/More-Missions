@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_desertDam_aDes.ec1ef55c-dd20-5d87-87d1-f35dd8f600e2",
+  "MapID": "mapGeneral_desertDam_aDes",
+  "Name": "encMC_MajorPushTwo_DesertDam",
+  "FriendlyName": "Desert Dam",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "ec1ef55c-dd20-5d87-87d1-f35dd8f600e2",
+  "TagSetID": "mapGeneral_desertDam_aDes.ec1ef55c-dd20-5d87-87d1-f35dd8f600e2",
+  "IncludeInBuild": "1"
+}

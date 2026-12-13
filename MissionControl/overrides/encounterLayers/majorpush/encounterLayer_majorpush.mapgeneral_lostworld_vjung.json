@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_lostWorld_vJung.9233e3d0-03d1-51b8-a7d0-0a4b7b0be5e3",
+  "MapID": "mapGeneral_lostWorld_vJung",
+  "Name": "encMC_MajorPush_LostWorld",
+  "FriendlyName": "Lost World",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "9233e3d0-03d1-51b8-a7d0-0a4b7b0be5e3",
+  "TagSetID": "mapGeneral_lostWorld_vJung.9233e3d0-03d1-51b8-a7d0-0a4b7b0be5e3",
+  "IncludeInBuild": "1"
+}

@@ -200,9 +200,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 464.0,
-            "y": 145.51,
-            "z": 64.0
+            "x": 284.1, "y": 128.35, "z": 293.3
           }
         }
       }
@@ -214,9 +212,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 944.0,
-            "y": 146.46,
-            "z": -32.0
+            "x": -394.7, "y": 130.67, "z": -235.7
           }
         }
       }
@@ -255,7 +251,7 @@
       "Action": "ObjectMerge",
       "Value": {
         "Title": "Dust-off \u2014 6 rounds",
-        "NumberOfUnitsToOccupy": 1,
+        "NumberOfUnitsToOccupy": 4,
         "UseDropship": false
       }
     },
@@ -266,9 +262,9 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": -224.0,
-            "y": 102.01,
-            "z": -452.0
+            "x": -232.94,
+            "y": 103.56,
+            "z": -476.40
           }
         },
         "Radius": 120.0,
@@ -319,6 +315,20 @@
         },
         "Width": 2000,
         "Length": 2000
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Fight_Order')].Children[?(@.Name == 'Region_Fight_Order')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -832.0,
+            "y": 144.65,
+            "z": -432.0
+          }
+        }
       }
     },
     {
@@ -606,6 +616,11 @@
       "Action": "Replace",
       "Value": [
         {
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "c2f25b04-333f-44ae-8418-2fad15a3125c",
+          "CompletionType": "Succeed"
+        },
+        {
           "Type": "Dialogue",
           "DialogueGuid": "a11e5004-0005-4c00-a000-000000000005"
         },
@@ -694,8 +709,9 @@
       "Action": "Replace",
       "Value": [
         {
-          "Type": "Dialogue",
-          "DialogueGuid": "7db35656-45bc-4a78-aa7f-7a91e0f45a6d"
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "b22e6007-0006-4c00-b000-000000000006",
+          "CompletionType": "Succeed"
         },
         {
           "Type": "SetStatus",
@@ -782,6 +798,30 @@
           "Status": "Success"
         }
       ]
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Tank')].Children[?(@.Name == 'Objective_Event_Tank')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Gain visual confirmation of enemy mech lance",
+        "Description": "See the enemy mech lance. Killing it is not required."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech')].Children[?(@.Name == 'Objective_Event_Mech')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech_2')].Children[?(@.Name == 'Objective_Event_Mech_2')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
     }
   ]
 }

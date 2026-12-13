@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_CentralMound_iTnd.5ecf2d82-a351-5987-81f0-80e04378518f",
+  "MapID": "mapGeneral_CentralMound_iTnd",
+  "Name": "encMC_MajorPush_CentralMound",
+  "FriendlyName": "Central Mound",
+  "Description": "Major Push three-site layer. Type 18020. Mesh trial.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "5ecf2d82-a351-5987-81f0-80e04378518f",
+  "TagSetID": "mapGeneral_CentralMound_iTnd.5ecf2d82-a351-5987-81f0-80e04378518f",
+  "IncludeInBuild": "1"
+}

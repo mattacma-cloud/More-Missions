@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_sunkenHills_iTnd.563b803d-764a-546c-9453-34c6a4db6929",
+  "MapID": "mapGeneral_sunkenHills_iTnd",
+  "Name": "encMC_MajorPush_SunkenHills",
+  "FriendlyName": "Sunken Hills",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "563b803d-764a-546c-9453-34c6a4db6929",
+  "TagSetID": "mapGeneral_sunkenHills_iTnd.563b803d-764a-546c-9453-34c6a4db6929",
+  "IncludeInBuild": "1"
+}

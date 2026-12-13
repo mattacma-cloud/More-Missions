@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_alpineCathedral_iTnd.2d4c4a10-9e22-51fe-9ea8-43cccb1462d8",
+  "MapID": "mapGeneral_alpineCathedral_iTnd",
+  "Name": "encMC_MajorPushTwo_AlpineCathedral",
+  "FriendlyName": "Alpine Cathedral",
+  "Description": "Major Push two-site layer. Type 18021. No Charlie.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "2d4c4a10-9e22-51fe-9ea8-43cccb1462d8",
+  "TagSetID": "mapGeneral_alpineCathedral_iTnd.2d4c4a10-9e22-51fe-9ea8-43cccb1462d8",
+  "IncludeInBuild": "1"
+}

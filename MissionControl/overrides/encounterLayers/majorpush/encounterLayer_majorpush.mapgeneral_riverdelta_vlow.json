@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_riverDelta_vLow.a82a136a-19cf-5bd1-b27a-04caf249fe4c",
+  "MapID": "mapGeneral_riverDelta_vLow",
+  "Name": "encMC_MajorPush_RiverDelta",
+  "FriendlyName": "River Delta",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "a82a136a-19cf-5bd1-b27a-04caf249fe4c",
+  "TagSetID": "mapGeneral_riverDelta_vLow.a82a136a-19cf-5bd1-b27a-04caf249fe4c",
+  "IncludeInBuild": "1"
+}

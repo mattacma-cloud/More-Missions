@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_borealForest_iGlc.bca9fddb-07f6-5082-9da8-285bd4fe75b2",
+  "MapID": "mapGeneral_borealForest_iGlc",
+  "Name": "encMC_MajorPushTwo_BorealForest",
+  "FriendlyName": "Boreal Forest",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "bca9fddb-07f6-5082-9da8-285bd4fe75b2",
+  "TagSetID": "mapGeneral_borealForest_iGlc.bca9fddb-07f6-5082-9da8-285bd4fe75b2",
+  "IncludeInBuild": "1"
+}

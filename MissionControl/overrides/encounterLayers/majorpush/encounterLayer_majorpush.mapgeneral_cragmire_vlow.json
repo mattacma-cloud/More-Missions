@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_cragMire_vLow.f18d660b-2849-5b1e-b4bc-8de51d986d85",
+  "MapID": "mapGeneral_cragMire_vLow",
+  "Name": "encMC_MajorPush_CragMire",
+  "FriendlyName": "Crag Mire",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "f18d660b-2849-5b1e-b4bc-8de51d986d85",
+  "TagSetID": "mapGeneral_cragMire_vLow.f18d660b-2849-5b1e-b4bc-8de51d986d85",
+  "IncludeInBuild": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_rockyCliffs_vHigh.a5ab6c96-28bb-5d69-a01b-da6c62234cc7",
+  "MapID": "mapGeneral_rockyCliffs_vHigh",
+  "Name": "encMC_MajorPushTwo_RockyCliffs",
+  "FriendlyName": "Rocky Cliffs",
+  "Description": "Major Push two-site layer. Type 18021. No Charlie.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "a5ab6c96-28bb-5d69-a01b-da6c62234cc7",
+  "TagSetID": "mapGeneral_rockyCliffs_vHigh.a5ab6c96-28bb-5d69-a01b-da6c62234cc7",
+  "IncludeInBuild": "1"
+}

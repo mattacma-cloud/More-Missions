@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_pocketLakes_vJung.a5ab4e9a-fd02-54a0-9860-f279a987e9d6",
+  "MapID": "mapGeneral_pocketLakes_vJung",
+  "Name": "encMC_MajorPushTwo_PocketLakes",
+  "FriendlyName": "Pocket Lakes",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "a5ab4e9a-fd02-54a0-9860-f279a987e9d6",
+  "TagSetID": "mapGeneral_pocketLakes_vJung.a5ab4e9a-fd02-54a0-9860-f279a987e9d6",
+  "IncludeInBuild": "1"
+}

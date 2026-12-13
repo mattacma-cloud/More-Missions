@@ -2,12 +2,15 @@
   "Name": "MoreMissions",
   "Enabled": true,
   "Version": "1.0.0",
-  "Description": "Lets a Mission Control lance team swap finish every unit when that result has no combat reference. Arms map structures for Combat Patrol. After a map is chosen, the waypoint and dust-off lines name that map's round count. Missing a waypoint fails the contract. Reaching dust-off ends it as a win. guaranteed.json is empty, so Combat Patrol uses the normal contract draw.",
+  "Description": "Lets a Mission Control lance team swap finish every unit when that result has no combat reference. Arms map structures for Combat Patrol. After a map is chosen, the waypoint and dust-off lines name that map's round count. Missing a waypoint fails the contract. Reaching dust-off ends it as a win. Combat Patrol rolls one variant when the contract is created. The card stays at 0.6 until that twist. guaranteed.json is empty, so contracts use the normal draw.",
   "Author": "Blacknova",
-  "DLL": "MoreMissions.next18.dll",
+  "DLL": "MoreMissions.next37.dll",
   "DLLEntryPoint": "MoreMissions.Main.Init",
   "DependsOn": [
     "ModTek",
     "Mission Control"
+  ],
+  "DataAddendumEntries": [
+    { "name": "BattleTech.ContractTypeEnumeration", "path": "enums/ContractType.json" }
   ]
 }

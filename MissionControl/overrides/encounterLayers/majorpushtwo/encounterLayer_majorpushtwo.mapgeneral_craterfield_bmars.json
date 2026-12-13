@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_craterField_bMars.d203f424-563e-5be2-b114-0e431b838504",
+  "MapID": "mapGeneral_craterField_bMars",
+  "Name": "encMC_MajorPushTwo_CraterField",
+  "FriendlyName": "Crater Field",
+  "Description": "Major Push two-site layer. Type 18021. No Charlie.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "d203f424-563e-5be2-b114-0e431b838504",
+  "TagSetID": "mapGeneral_craterField_bMars.d203f424-563e-5be2-b114-0e431b838504",
+  "IncludeInBuild": "1"
+}

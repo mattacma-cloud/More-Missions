@@ -15,7 +15,7 @@
           "Type": "World",
           "Value": {
             "x": -480.0,
-            "y": 214.4,
+            "y": 400.0,
             "z": -96.0
           }
         },
@@ -27,7 +27,7 @@
             "z": 0.0
           }
         },
-        "PreciseSpawnPoints": true,
+        "PreciseSpawnPoints": false,
         "SpawnPointPositions": {
           "ec9d2280-ca9a-4d90-8a20-963d8a4c0a39": {
             "x": 0.0,
@@ -36,17 +36,17 @@
           },
           "5df48a48-1840-49b0-84e9-126847053afa": {
             "x": 0.0,
-            "y": 0.0,
+            "y": 3.06,
             "z": 26.0
           },
           "a55fc76c-c955-4b61-bb64-2608c9beb9f5": {
             "x": 0.0,
-            "y": 0.0,
+            "y": 5.36,
             "z": 52.0
           },
           "0f10a383-7325-4726-b2c4-a0ef416e4b27": {
             "x": 0.0,
-            "y": 0.0,
+            "y": 5.23,
             "z": 78.0
           }
         },
@@ -58,7 +58,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_1_Occupy')].Children[?(@.Name == 'Objective_Leg_1')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 1 \u2014 7 rounds, lance",
+        "Title": "Waypoint 1 — 7 rounds, lance",
         "Description": "Reach Waypoint 1 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -83,7 +83,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_2_Occupy')].Children[?(@.Name == 'Objective_Leg_2')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 2 \u2014 7 rounds, lance",
+        "Title": "Waypoint 2 — 7 rounds, lance",
         "Description": "Reach Waypoint 2 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -108,7 +108,7 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Leg_3_Occupy')].Children[?(@.Name == 'Objective_Leg_3')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Waypoint 3 \u2014 6 rounds, lance",
+        "Title": "Waypoint 3 — 6 rounds, lance",
         "Description": "Reach Waypoint 3 with your entire lance.",
         "NumberOfUnitsToOccupy": 4,
         "IsPrimaryObjective": true
@@ -162,11 +162,11 @@
             "z": 573.0
           }
         },
-        "PreciseSpawnPoints": true,
+        "PreciseSpawnPoints": false,
         "SpawnPointPositions": {
           "32c009c0-6533-4410-8ccd-620fc87f9072": {
-            "x": 0.0,
-            "y": 0.0,
+            "x": 16.0,
+            "y": -2.02,
             "z": 0.0
           }
         },
@@ -216,13 +216,6 @@
       }
     },
     {
-      "Path": "Chunks[?(@.Name == 'Chunk_Event_Turrets')]",
-      "Action": "ObjectMerge",
-      "Value": {
-        "StartingStatus": "Active"
-      }
-    },
-    {
       "Path": "Chunks[?(@.Name == 'Chunk_Event_Artillery_Overwatch')].Children[?(@.Name == 'Spawner_Artillery_Overwatch')]",
       "Action": "ObjectMerge",
       "Value": {
@@ -255,8 +248,8 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Exit_Mission')].Children[?(@.Name == 'Objective_Exit_Mission')]",
       "Action": "ObjectMerge",
       "Value": {
-        "Title": "Dust-off \u2014 6 rounds",
-        "NumberOfUnitsToOccupy": 1,
+        "Title": "Dust-off — 6 rounds",
+        "NumberOfUnitsToOccupy": 4,
         "UseDropship": false
       }
     },
@@ -267,9 +260,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": -684.0,
-            "y": 254.27,
-            "z": 248.0
+            "x": -725.41, "y": 210.62, "z": 563.13
           }
         },
         "Radius": 120.0,
@@ -282,8 +273,8 @@
       "Action": "ObjectMerge",
       "Value": {
         "Title": "Destroy All Buildings Within the Objective Zone",
-        "IsPrimaryObjective": false,
-        "DisplayToUser": false,
+        "IsPrimaryObjective": true,
+        "DisplayToUser": true,
         "RequiredTagsOnUnit": [
           "Player 1"
         ],
@@ -296,14 +287,14 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Event_Buildings')]",
       "Action": "ObjectMerge",
       "Value": {
-        "StartingStatus": "Inactive"
+        "StartingStatus": "Active"
       }
     },
     {
       "Path": "Chunks[?(@.Name == 'Chunk_Event_Buildings_Occupy')]",
       "Action": "ObjectMerge",
       "Value": {
-        "StartingStatus": "Inactive"
+        "StartingStatus": "Active"
       }
     },
     {
@@ -320,6 +311,48 @@
         },
         "Width": 2000,
         "Length": 2000
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Fight_Order')].Children[?(@.Name == 'Region_Fight_Order')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -480.0,
+            "y": 400.0,
+            "z": -96.0
+          }
+        }
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Leg_4_Occupy')].Children[?(@.Name == 'Region_Leg_4')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -464.0,
+            "y": 400.0,
+            "z": -96.0
+          }
+        }
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Leg_5_Occupy')].Children[?(@.Name == 'Region_Leg_5')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -496.0,
+            "y": 400.0,
+            "z": -96.0
+          }
+        }
       }
     },
     {
@@ -350,11 +383,6 @@
           "Type": "SetStatus",
           "Status": "Active",
           "EncounterGuid": "3d2a70f6-720a-475e-9e38-f3dab5243eb3"
-        },
-        {
-          "Type": "SetStatus",
-          "Status": "Active",
-          "EncounterGuid": "b22e6001-0006-4c00-b000-000000000006"
         },
         {
           "Type": "Delay",
@@ -616,10 +644,6 @@
       "Path": "Triggers[?(@.Name == 'Trigger_Open_Evac')].Results",
       "Action": "Replace",
       "Value": [
-        {
-          "Type": "Dialogue",
-          "DialogueGuid": "7db35656-45bc-4a78-aa7f-7a91e0f45a6d"
-        },
         {
           "Type": "SetStatus",
           "Status": "Active",

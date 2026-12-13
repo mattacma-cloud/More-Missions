@@ -186,9 +186,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 32.0,
-            "y": 105.65,
-            "z": -800.0
+            "x": 8.4, "y": 106.74, "z": -825.7
           }
         }
       }
@@ -200,9 +198,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 32.0,
-            "y": 104.45,
-            "z": -736.0
+            "x": -37.0, "y": 107.13, "z": -811.2
           }
         }
       }
@@ -241,7 +237,7 @@
       "Action": "ObjectMerge",
       "Value": {
         "Title": "Dust-off \u2014 5 rounds",
-        "NumberOfUnitsToOccupy": 1,
+        "NumberOfUnitsToOccupy": 4,
         "UseDropship": false
       }
     },
@@ -252,9 +248,7 @@
         "Position": {
           "Type": "World",
           "Value": {
-            "x": 452.0,
-            "y": 180.8,
-            "z": -584.0
+            "x": 222.70, "y": 115.96, "z": -483.70
           }
         },
         "Radius": 120.0,
@@ -267,8 +261,8 @@
       "Action": "ObjectMerge",
       "Value": {
         "Title": "Destroy All Buildings Within the Objective Zone",
-        "IsPrimaryObjective": false,
-        "DisplayToUser": false,
+        "IsPrimaryObjective": true,
+        "DisplayToUser": true,
         "RequiredTagsOnUnit": [
           "Player 1"
         ],
@@ -281,14 +275,14 @@
       "Path": "Chunks[?(@.Name == 'Chunk_Event_Buildings')]",
       "Action": "ObjectMerge",
       "Value": {
-        "StartingStatus": "Inactive"
+        "StartingStatus": "Active"
       }
     },
     {
       "Path": "Chunks[?(@.Name == 'Chunk_Event_Buildings_Occupy')]",
       "Action": "ObjectMerge",
       "Value": {
-        "StartingStatus": "Inactive"
+        "StartingStatus": "Active"
       }
     },
     {
@@ -305,6 +299,20 @@
         },
         "Width": 2000,
         "Length": 2000
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Fight_Order')].Children[?(@.Name == 'Region_Fight_Order')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Position": {
+          "Type": "World",
+          "Value": {
+            "x": -544.0,
+            "y": 316.49,
+            "z": 80.0
+          }
+        }
       }
     },
     {
@@ -597,8 +605,9 @@
       "Action": "Replace",
       "Value": [
         {
-          "Type": "Dialogue",
-          "DialogueGuid": "7db35656-45bc-4a78-aa7f-7a91e0f45a6d"
+          "Type": "CompleteObjective",
+          "ObjectiveGuid": "b22e6007-0006-4c00-b000-000000000006",
+          "CompletionType": "Succeed"
         },
         {
           "Type": "SetStatus",
@@ -685,6 +694,22 @@
           "Status": "Success"
         }
       ]
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Tank')].Children[?(@.Name == 'Objective_Event_Tank')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Gain visual confirmation of enemy mech lance",
+        "Description": "See the enemy mech lance. Killing it is not required."
+      }
+    },
+    {
+      "Path": "Chunks[?(@.Name == 'Chunk_Event_Mech_2')].Children[?(@.Name == 'Objective_Event_Mech_2')]",
+      "Action": "ObjectMerge",
+      "Value": {
+        "Title": "Avoid or Kill enemy hunting lance",
+        "Description": "Kill that lance, or reach the next waypoint."
+      }
     }
   ]
 }

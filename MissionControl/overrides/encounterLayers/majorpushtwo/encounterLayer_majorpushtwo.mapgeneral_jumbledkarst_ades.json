@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_jumbledKarst_aDes.8984b33d-536d-59c0-90f9-b537c8dad380",
+  "MapID": "mapGeneral_jumbledKarst_aDes",
+  "Name": "encMC_MajorPushTwo_JumbledKarst",
+  "FriendlyName": "Jumbled Karst",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "8984b33d-536d-59c0-90f9-b537c8dad380",
+  "TagSetID": "mapGeneral_jumbledKarst_aDes.8984b33d-536d-59c0-90f9-b537c8dad380",
+  "IncludeInBuild": "1"
+}

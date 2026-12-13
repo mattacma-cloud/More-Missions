@@ -2,5 +2,8 @@
   "ID": "CombatPatrol_mapGeneral_sunkenHills_iTnd_D2",
   "DynamicWithdraw": {
     "Enable": false
+  },
+  "AdditionalPlayerMechs": {
+    "Enable": true
   }
 }

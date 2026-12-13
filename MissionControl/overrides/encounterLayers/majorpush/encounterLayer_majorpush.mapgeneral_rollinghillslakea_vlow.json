@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_rollingHillsLakeA_vLow.a085f7a4-cdb4-581e-b5d2-0c0ecd7be68a",
+  "MapID": "mapGeneral_rollingHillsLakeA_vLow",
+  "Name": "encMC_MajorPush_RollingHillsLakeA",
+  "FriendlyName": "Rolling Hills Lake A",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "a085f7a4-cdb4-581e-b5d2-0c0ecd7be68a",
+  "TagSetID": "mapGeneral_rollingHillsLakeA_vLow.a085f7a4-cdb4-581e-b5d2-0c0ecd7be68a",
+  "IncludeInBuild": "1"
+}

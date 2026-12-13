@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_terraceLakes_vLow.f405cfbb-393d-530d-b0c1-cf27fa3c0db8",
+  "MapID": "mapGeneral_terraceLakes_vLow",
+  "Name": "encMC_MajorPushTwo_TerraceLakes",
+  "FriendlyName": "Terrace Lakes",
+  "Description": "Major Push two-site layer. Type 18021. No Charlie.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "f405cfbb-393d-530d-b0c1-cf27fa3c0db8",
+  "TagSetID": "mapGeneral_terraceLakes_vLow.f405cfbb-393d-530d-b0c1-cf27fa3c0db8",
+  "IncludeInBuild": "1"
+}

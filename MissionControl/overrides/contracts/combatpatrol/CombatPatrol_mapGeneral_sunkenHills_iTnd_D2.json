@@ -19,7 +19,7 @@
     "OnContractFailureResults": [],
     "contractTypeID": "CombatPatrolSunkenD2",
     "encounterPlayStyle": "SinglePlayer",
-    "maxNumberOfPlayerUnits": 4,
+    "maxNumberOfPlayerUnits": 8,
     "lanceMinTonnage": -1,
     "lanceMaxTonnage": -1,
     "mechMinTonnages": [
@@ -231,6 +231,206 @@
     "dialogueList": [
         {
             "dialogue": {
+                "EncounterObjectGuid": "b11b6e01-6e11-4a1e-9c31-0a11b6e0d001"
+            },
+            "name": "Dialogue_Fight_Hold",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Commander, change of orders from HQ. You need to take out the line forces in the area. {TEAM_EMP.FactionDef.Name} can't get forces into the area as soon as hoped, so we need to do some clean up.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e02-6e11-4a1e-9c31-0a11b6e0d002"
+            },
+            "name": "Dialogue_Fight_Clear",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Commander, we've ticked boxes we did not know we had. {TEAM_EMP.FactionDef.Name} wanted us to take care of the lances we encountered as well, but you already did that. Nice work.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e03-6e11-4a1e-9c31-0a11b6e0d003"
+            },
+            "name": "Dialogue_Fight_Done",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Commander, that's this overblown recon sweep done and dusted. We better be getting well for paid this.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e04-6e11-4a1e-9c31-0a11b6e0d004"
+            },
+            "name": "Dialogue_Allied_Appear",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Commander, we have a problem. We've got IFF's that are not {TEAM_TAR.FactionDef.Name} and that could be a real problem. We need to work out who they are for {TEAM_EMP.FactionDef.Name}.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e05-6e11-4a1e-9c31-0a11b6e0d005"
+            },
+            "name": "Dialogue_Allied_Hold",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Commander, HQ wants you to loop back and take out that {ALLY_FACTION}.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e06-6e11-4a1e-9c31-0a11b6e0d006"
+            },
+            "name": "Dialogue_Allied_Clear",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Nice work, Commander. {TEAM_EMP.FactionDef.Name} is happy we've not only identified {ALLY_FACTION}, but dealt with them as well.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e07-6e11-4a1e-9c31-0a11b6e0d007"
+            },
+            "name": "Dialogue_Surprise_Appear",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Ah, Commander, there's a group of unidentified 'Mechs coming in at you, more than a lance and moving fast. We don't think they are here to support {TEAM_TAR.FactionDef.Name}, as they blew though one of their pickets fifteen minutes ago, but we can't be sure. HQ wants them ID'd and taken down no matter who they are. Better get on it.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
+                "EncounterObjectGuid": "b11b6e08-6e11-4a1e-9c31-0a11b6e0d008"
+            },
+            "name": "Dialogue_Surprise_Clear",
+            "overrideDialogueBucketId": "",
+            "dialogueContent": [
+                {
+                    "words": "Well, that's going to make Yang extra happy, despite the damage those 'Mechs did. It's going to be interesting working out just who they were.",
+                    "wordsColor": {
+                        "g": 1,
+                        "r": 1,
+                        "b": 1,
+                        "a": 1
+                    },
+                    "selectedCastDefId": "castDef_DariusDefault",
+                    "emote": "Default",
+                    "audioName": "NONE",
+                    "cameraFocusGuid": "",
+                    "cameraDistance": "Far",
+                    "cameraHeight": "Default",
+                    "revealRadius": -1
+                }
+            ]
+        },
+        {
+            "dialogue": {
                 "EncounterObjectGuid": "f7e65b8c-6927-4a2a-baf2-04fe19319c7a"
             },
             "name": "Dialogue_MissionStart",
@@ -362,7 +562,7 @@
             "overrideDialogueBucketId": "",
             "dialogueContent": [
                 {
-                    "words": "Waypoint 2 is ahead. Move quickly.",
+                    "words": "Good work, Commander. Waypoint 2 is ahead, and we are advised that there are tanks in the area.",
                     "wordsColor": {
                         "g": 1,
                         "r": 1,

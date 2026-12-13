@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_frostySlopes_iTnd.f7ea0887-34e2-51e5-aa29-8570941236be",
+  "MapID": "mapGeneral_frostySlopes_iTnd",
+  "Name": "encMC_MajorPush_FrostySlopes",
+  "FriendlyName": "Frosty Slopes",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "f7ea0887-34e2-51e5-aa29-8570941236be",
+  "TagSetID": "mapGeneral_frostySlopes_iTnd.f7ea0887-34e2-51e5-aa29-8570941236be",
+  "IncludeInBuild": "1"
+}

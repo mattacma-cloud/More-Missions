@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_paupersCanyon_aWst.64b68a54-0f92-5df4-a715-99181085cb9e",
+  "MapID": "mapGeneral_paupersCanyon_aWst",
+  "Name": "encMC_MajorPush_PaupersCanyon",
+  "FriendlyName": "Paupers Canyon",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "64b68a54-0f92-5df4-a715-99181085cb9e",
+  "TagSetID": "mapGeneral_paupersCanyon_aWst.64b68a54-0f92-5df4-a715-99181085cb9e",
+  "IncludeInBuild": "1"
+}

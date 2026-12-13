@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_theMound_vHigh.5be11c38-691d-5637-914b-659a68f89ccc",
+  "MapID": "mapGeneral_theMound_vHigh",
+  "Name": "encMC_MajorPush_TheMound",
+  "FriendlyName": "The Mound",
+  "Description": "Major Push three-site layer. Type 18020. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18020",
+  "EncounterLayerGUID": "5be11c38-691d-5637-914b-659a68f89ccc",
+  "TagSetID": "mapGeneral_theMound_vHigh.5be11c38-691d-5637-914b-659a68f89ccc",
+  "IncludeInBuild": "1"
+}

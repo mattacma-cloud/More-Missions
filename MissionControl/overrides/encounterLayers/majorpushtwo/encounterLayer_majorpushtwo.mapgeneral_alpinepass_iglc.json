@@ -1,0 +1,12 @@
+{
+  "EncounterLayerID": "mapGeneral_alpinePass_iGlc.cd68c7f1-4fef-586b-8bfd-e37efbd9792e",
+  "MapID": "mapGeneral_alpinePass_iGlc",
+  "Name": "encMC_MajorPushTwo_AlpinePass",
+  "FriendlyName": "Alpine Pass",
+  "Description": "Major Push two-site layer. Type 18021. Mesh pass.",
+  "BattleValue": "0",
+  "ContractTypeID": "18021",
+  "EncounterLayerGUID": "cd68c7f1-4fef-586b-8bfd-e37efbd9792e",
+  "TagSetID": "mapGeneral_alpinePass_iGlc.cd68c7f1-4fef-586b-8bfd-e37efbd9792e",
+  "IncludeInBuild": "1"
+}
