@@ -373,9 +373,9 @@ Being betrayed on the field due to circumstance greatly changes the dynamic of t
 
 ##AI Use Note
 
-M mods use AI in some way, as noted below:
-Art: Exisiting BattleTech art is used where ever possible, as is other art I create myself. Only where those two points cannot cover a mod's needs are AI art assets used. 
-Creative Writing:: None. I do all of my own writing, though AI is sometimes used to assemble my prewritten text elements into larger combinations for me.
-Music and Audio: No.
-Video: No.
-Code: AI invloved.
+My mods use AI in some way, as noted below:
++ Art: Exisiting BattleTech art is used where ever possible, as is other art I create myself. Only where those two points cannot cover a mod's needs are AI art assets used. 
++ Creative Writing:: None. I do all of my own writing, though AI is sometimes used to assemble my prewritten text elements into larger combinations for me.
++ Music and Audio: No.
++ Video: No.
++ Code: AI invloved.
