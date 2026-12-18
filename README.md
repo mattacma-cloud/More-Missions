@@ -43,19 +43,89 @@ I will be releasing a mission type as a group, playable across all biomes and on
 
 4. As this package does not include a `settings.json`, to have missions work as designed, in your existing `Mods\MissionControl\settings.json`, add these names to `ExcludeContractTypes` under `RandomSpawns`, `AdditionalLances`, `ExtendedLances`, and `DynamicWithdraw`.  
 
-Names to add: Add after "Warzone" as follows (don't forget to add the comma after Warzone):
-                                                              ,
+Change the fields above from:
+
+```
+                         "ExcludeContractTypes":  [
+                                                      "SoloDuel",
+                                                      "DuoDuel",
+                                                      "BattleRoyale",
+                                                      "DefenseInDepth",
+                                                      "OrganizedRetreat",
+                                                      "Scramble_DefendBase",
+                                                      "Split_DefendBase",
+                                                      "Switch_Assassinate",
+                                                      "Warzone"
+                                                  ]
+```
+to this
+
+```
+                         "ExcludeContractTypes":  [
+                                                      "SoloDuel",
+                                                      "DuoDuel",
+                                                      "BattleRoyale",
+                                                      "DefenseInDepth",
+                                                      "OrganizedRetreat",
+                                                      "Scramble_DefendBase",
+                                                      "Split_DefendBase",
+                                                      "Switch_Assassinate",
+                                                      "Warzone",
                                                       "CombatPatrol",
                                                       "CombatPatrolD2",
                                                       "CombatPatrolD5",
                                                       "CombatPatrolD8",
                                                       "CombatPatrolSunkenD2",
                                                       "CombatPatrolSunkenD5",
-                                                      "CombatPatrolSunkenD8".
+                                                      "CombatPatrolSunkenD8",
                                                       "MajorPush",
-                                                      "MajorPushTwo"
+                                                      "MajorPushTwo",
+                                                      "RapidAdvance",
+                                                      "PlanetaryLanding",
+                                                      "PlanetaryEvacuation",
+                                                      "ComplexAssignment",
+                                                      "ContestedGround",
+                                                      "Reconnaissance",
+                                                      "ScoutHunt",
+                                                      "PreventTheLanding",
+                                                      "PreventTheEvacuation",
+                                                      "TheVice",
+                                                      "ByTheSword"
+                                                  ]
+```
 
 5. These contracts use the drop zone on the layer. In `Mods\CustomUnits\mod.json`, `ManualDeployForbidContractTypes` should include the same names in the way outlined above.
+
+After this line:
+```
+		"AskForDeployManual": true,
+```
+Inssert these lines
+```
+    "ManualDeployForbidContractTypes": [
+      "Scramble_DefendBase",
+      "CombatPatrol",
+      "CombatPatrolD2",
+      "CombatPatrolD5",
+      "CombatPatrolD8",
+      "CombatPatrolSunkenD2",
+      "CombatPatrolSunkenD5",
+      "CombatPatrolSunkenD8",
+      "ByTheSword",
+      "TheVice",
+      "PreventTheEvacuation",
+      "PreventTheLanding",
+      "ScoutHunt",
+      "Reconnaissance",
+      "ContestedGround",
+      "ComplexAssignment",
+      "PlanetaryEvacuation",
+      "PlanetaryLanding",
+      "RapidAdvance",
+      "MajorPush",
+      "MajorPushTwo"
+    ],
+```
 
 6. Close the game, delete `Mods\.modtek\Cache`, and restart.
 
